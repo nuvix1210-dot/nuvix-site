@@ -1,0 +1,625 @@
+{
+  "graphics": [
+    {
+      "id": "sweet-bakery",
+      "t": "Sweet Crumb Bakery Posts",
+      "k": "Social media posters",
+      "ind": "Bakery & desserts",
+      "d": "A series of Instagram posters for bakery and dessert brands, built around bold typography, rich burgundy tones and appetising product photography.",
+      "st": "Bold, warm, appetising, burgundy-led",
+      "cv": [
+        "/images/full/u1.webp",
+        "/images/full/u3.webp",
+        "/images/full/u4.webp",
+        "/images/full/u5.webp",
+        "/images/full/u6.webp",
+        "/images/full/u7.webp"
+      ],
+      "pg": [
+        {
+          "name": "Bakery & dessert posters",
+          "images": [
+            "/images/full/u1.webp",
+            "/images/full/u3.webp",
+            "/images/full/u4.webp",
+            "/images/full/u5.webp",
+            "/images/full/u6.webp",
+            "/images/full/u7.webp"
+          ]
+        }
+      ],
+      "c": "design"
+    },
+    {
+      "id": "burger-posters",
+      "t": "Burger Poster Series",
+      "k": "Social media posters",
+      "ind": "Fast food & restaurants",
+      "d": "Food and burger posters in bold red palettes, from big playful headlines and close-up photography to offer-led designs, built to stop the scroll.",
+      "st": "Loud, punchy, red-led, appetite-first",
+      "cv": [
+        "/images/full/b1.webp",
+        "/images/full/b2.webp",
+        "/images/full/b3.webp",
+        "/images/full/b4.webp",
+        "/images/full/b5.webp",
+        "/images/full/b6.webp"
+      ],
+      "pg": [
+        {
+          "name": "Burger posters",
+          "images": [
+            "/images/full/b1.webp",
+            "/images/full/b2.webp",
+            "/images/full/b3.webp",
+            "/images/full/b4.webp",
+            "/images/full/b5.webp",
+            "/images/full/b6.webp",
+            "/images/full/b7.webp",
+            "/images/full/b8.webp",
+            "/images/full/r1.webp",
+            "/images/full/r2.webp",
+            "/images/full/r3.webp",
+            "/images/full/r4.webp",
+            "/images/full/r5.webp",
+            "/images/full/r6.webp"
+          ]
+        }
+      ],
+      "c": "design"
+    },
+    {
+      "id": "glowora",
+      "t": "Glowora Beauty Campaign",
+      "k": "Product campaign graphics",
+      "ind": "Beauty & skincare",
+      "d": "Product-led campaign graphics for a beauty brand covering skincare, fragrance, nails and lipstick, with soft palettes and oversized type.",
+      "st": "Soft, clean, premium, colour-matched palettes",
+      "cv": [
+        "/images/full/p49.webp",
+        "/images/full/p46.webp",
+        "/images/full/p48.webp",
+        "/images/full/p45.webp",
+        "/images/full/u10.webp",
+        "/images/full/p47.webp"
+      ],
+      "pg": [
+        {
+          "name": "Campaign graphics",
+          "images": [
+            "/images/full/u10.webp",
+            "/images/full/p45.webp",
+            "/images/full/p46.webp",
+            "/images/full/p47.webp",
+            "/images/full/p48.webp",
+            "/images/full/p49.webp"
+          ]
+        }
+      ],
+      "c": "design"
+    },
+    {
+      "id": "instagram-sets",
+      "t": "Instagram Post Sets",
+      "k": "Carousels & post sets",
+      "ind": "Wellness & lifestyle",
+      "d": "Educational and promotional Instagram post sets, from calm editorial ADHD tips and a green collage carousel to stamp-style posts and soft pink diary promos.",
+      "st": "Calm, editorial, readable, soft palettes",
+      "cv": [
+        "/images/full/p14.webp",
+        "/images/full/p20.webp",
+        "/images/full/p36.webp",
+        "/images/full/p40.webp",
+        "/images/full/p15.webp",
+        "/images/full/p23.webp"
+      ],
+      "pg": [
+        {
+          "name": "Said by real people",
+          "images": [
+            "/images/full/p14.webp",
+            "/images/full/p15.webp",
+            "/images/full/p16.webp",
+            "/images/full/p17.webp",
+            "/images/full/p18.webp",
+            "/images/full/p19.webp"
+          ]
+        },
+        {
+          "name": "Quick fixes carousel",
+          "images": [
+            "/images/full/p20.webp",
+            "/images/full/p24.webp",
+            "/images/full/p23.webp",
+            "/images/full/p22.webp",
+            "/images/full/p25.webp",
+            "/images/full/p21.webp"
+          ]
+        },
+        {
+          "name": "Stamp-style posts",
+          "images": [
+            "/images/full/p36.webp",
+            "/images/full/p35.webp",
+            "/images/full/p34.webp",
+            "/images/full/p33.webp",
+            "/images/full/p37.webp"
+          ]
+        },
+        {
+          "name": "My Little Diary promo posts",
+          "images": [
+            "/images/full/p40.webp",
+            "/images/full/p41.webp",
+            "/images/full/p42.webp",
+            "/images/full/p43.webp"
+          ]
+        }
+      ],
+      "c": "design"
+    },
+    {
+      "id": "instagram-mockups",
+      "t": "Instagram Feed Mockups",
+      "k": "Feed mockups",
+      "ind": "Bakery, café & burger brands",
+      "d": "Profile-grid mockups that show how a brand’s Instagram can look when its posts are designed together as one connected feed.",
+      "st": "Consistent, grid-first, brand-led",
+      "cv": [
+        "/images/full/p29.webp",
+        "/images/full/p31.webp"
+      ],
+      "pg": [
+        {
+          "name": "Feed mockups",
+          "images": [
+            "/images/full/p29.webp",
+            "/images/full/p30.webp",
+            "/images/full/p31.webp"
+          ]
+        }
+      ],
+      "c": "design"
+    },
+    {
+      "id": "friends-magazine",
+      "t": "Alex’s Magazine",
+      "k": "Magazine design",
+      "ind": "Lifestyle & friendship",
+      "d": "A friends and best-friends magazine with bold covers, photo collages, film-strip layouts and scrapbook-style spreads.",
+      "st": "Editorial, nostalgic, collage-led",
+      "tg": [
+        "Canva design"
+      ],
+      "link": "https://canva.link/m1xfa0gcis9sf6h",
+      "cv": [
+        "/images/full/m0.webp",
+        "/images/full/m1.webp",
+        "/images/full/m2.webp",
+        "/images/full/m3.webp",
+        "/images/full/m4.webp",
+        "/images/full/m5.webp"
+      ],
+      "pg": [
+        {
+          "name": "Magazine pages",
+          "images": [
+            "/images/full/m0.webp",
+            "/images/full/m1.webp",
+            "/images/full/m2.webp",
+            "/images/full/m3.webp",
+            "/images/full/m4.webp",
+            "/images/full/m5.webp"
+          ]
+        }
+      ],
+      "c": "design"
+    },
+    {
+      "id": "valentine-magazine",
+      "t": "Love Languages Decoded",
+      "k": "Magazine design",
+      "ind": "Relationships & Valentine’s Day",
+      "d": "A Valentine’s Day magazine in black and white with deep burgundy pages, mixing love notes, a playlist-style page and photo layouts.",
+      "st": "Romantic, monochrome, burgundy accents",
+      "tg": [
+        "Canva design"
+      ],
+      "link": "https://canva.link/db0bh2ttpybrdm9",
+      "cv": [
+        "/images/full/m6.webp",
+        "/images/full/m7.webp",
+        "/images/full/m9.webp",
+        "/images/full/m11.webp",
+        "/images/full/m12.webp",
+        "/images/full/m10.webp"
+      ],
+      "pg": [
+        {
+          "name": "Magazine pages",
+          "images": [
+            "/images/full/m6.webp",
+            "/images/full/m7.webp",
+            "/images/full/m8.webp",
+            "/images/full/m9.webp",
+            "/images/full/m10.webp",
+            "/images/full/m11.webp",
+            "/images/full/m12.webp"
+          ]
+        }
+      ],
+      "c": "design"
+    }
+  ],
+  "ar": {
+    "u1": 1.24,
+    "u3": 1.25,
+    "u4": 1.25,
+    "u5": 1.25,
+    "u6": 1.25,
+    "u7": 1.25,
+    "b1": 1.528,
+    "b2": 1.54,
+    "b3": 1.54,
+    "b4": 1.567,
+    "b5": 1.579,
+    "b6": 1.579,
+    "b7": 1.528,
+    "b8": 1.54,
+    "u10": 1.25,
+    "p45": 1.25,
+    "p46": 1.25,
+    "p47": 2.0,
+    "p48": 1.25,
+    "p49": 1.25,
+    "p14": 1.243,
+    "p15": 1.0,
+    "p16": 0.99,
+    "p17": 1.017,
+    "p18": 0.995,
+    "p19": 0.944,
+    "p20": 1.333,
+    "p24": 1.333,
+    "p23": 1.333,
+    "p22": 1.333,
+    "p25": 1.333,
+    "p21": 1.333,
+    "p36": 1.0,
+    "p35": 1.0,
+    "p34": 1.0,
+    "p33": 1.0,
+    "p37": 1.0,
+    "p40": 1.25,
+    "p41": 1.25,
+    "p42": 1.25,
+    "p43": 1.25,
+    "p29": 1.294,
+    "p30": 1.294,
+    "p31": 1.25,
+    "m0": 1.415,
+    "m1": 1.415,
+    "m2": 1.415,
+    "m3": 1.415,
+    "m4": 1.415,
+    "m5": 1.415,
+    "m6": 1.415,
+    "m7": 1.415,
+    "m8": 0.631,
+    "m9": 1.415,
+    "m10": 1.414,
+    "m11": 1.415,
+    "m12": 1.415,
+    "r1": 1.434,
+    "r2": 1.5,
+    "r3": 2.0,
+    "r4": 1.415,
+    "r5": 1.415,
+    "r6": 1.415
+  },
+  "websites": [
+    {
+      "id": "taste-haven",
+      "t": "Taste Haven Café",
+      "k": "Multi-page website",
+      "ind": "Cafe",
+      "d": "A coffee-focused website with menu, reservations, contact information and dedicated experiences pages, creating a clear online destination for café visitors.",
+      "f": [
+        "Menu and experience pages",
+        "Reservation flow",
+        "Contact and café information"
+      ],
+      "st": "Warm, refined, welcoming, coffeehouse-inspired",
+      "link": "https://pranalibagilgekar1.wixsite.com/taste-haven",
+      "pg": [
+        {
+          "name": "Home",
+          "images": [
+            "/images/full/ta0.webp",
+            "/images/full/ta1.webp",
+            "/images/full/ta2.webp",
+            "/images/full/ta3.webp",
+            "/images/full/ta4.webp",
+            "/images/full/ta5.webp"
+          ]
+        },
+        {
+          "name": "Menu",
+          "images": [
+            "/images/full/ta6.webp",
+            "/images/full/ta7.webp",
+            "/images/full/ta8.webp",
+            "/images/full/ta9.webp"
+          ]
+        },
+        {
+          "name": "Reservations",
+          "images": [
+            "/images/full/ta10.webp"
+          ]
+        },
+        {
+          "name": "Experiences",
+          "images": [
+            "/images/full/ta11.webp"
+          ]
+        }
+      ],
+      "c": "web",
+      "th": "/images/full/ta0.webp"
+    },
+    {
+      "id": "drape",
+      "t": "DRAPE",
+      "k": "E-commerce website",
+      "ind": "Fashion",
+      "d": "A polished fashion e-commerce website showcasing new arrivals, collections, editorial content, customer reviews and shopping features.",
+      "f": [
+        "Product and category browsing",
+        "Shopping cart",
+        "Newsletter signup"
+      ],
+      "st": "Feminine, editorial, polished, modern, fashion-led",
+      "link": "",
+      "pg": [
+        {
+          "name": "Home",
+          "images": [
+            "/images/full/dr0.webp",
+            "/images/full/dr1.webp",
+            "/images/full/dr2.webp",
+            "/images/full/dr3.webp",
+            "/images/full/dr4.webp",
+            "/images/full/dr5.webp",
+            "/images/full/dr6.webp",
+            "/images/full/dr7.webp",
+            "/images/full/dr8.webp",
+            "/images/full/dr9.webp"
+          ]
+        },
+        {
+          "name": "About Us",
+          "images": [
+            "/images/full/dr10.webp",
+            "/images/full/dr11.webp"
+          ]
+        },
+        {
+          "name": "Shop",
+          "images": [
+            "/images/full/dr12.webp"
+          ]
+        },
+        {
+          "name": "Blog",
+          "images": [
+            "/images/full/dr13.webp"
+          ]
+        }
+      ],
+      "c": "web",
+      "th": "/images/full/dr0.webp"
+    },
+    {
+      "id": "elegance-jewels",
+      "t": "Elegance Jewels",
+      "k": "E-commerce website",
+      "ind": "Jewellery",
+      "d": "A refined jewellery website presenting handcrafted collections, new arrivals, brand storytelling and a newsletter signup, with clear calls to explore the collections.",
+      "f": [
+        "Product collections and pricing",
+        "Brand story and process link",
+        "Trust messaging and newsletter form"
+      ],
+      "st": "Warm gold, editorial, refined, luxurious, calm premium feel",
+      "link": "https://pranalibagilgekar1.wixsite.com/elegance-jewels",
+      "pg": [
+        {
+          "name": "Home",
+          "images": [
+            "/images/full/el0.webp",
+            "/images/full/el1.webp",
+            "/images/full/el2.webp",
+            "/images/full/el3.webp",
+            "/images/full/el4.webp",
+            "/images/full/el5.webp",
+            "/images/full/el6.webp"
+          ]
+        },
+        {
+          "name": "About Us",
+          "images": [
+            "/images/full/el7.webp",
+            "/images/full/el8.webp",
+            "/images/full/el9.webp"
+          ]
+        },
+        {
+          "name": "Contact",
+          "images": [
+            "/images/full/el10.webp"
+          ]
+        },
+        {
+          "name": "Shop",
+          "images": [
+            "/images/full/el11.webp"
+          ]
+        },
+        {
+          "name": "Product page",
+          "images": [
+            "/images/full/el12.webp"
+          ]
+        }
+      ],
+      "c": "web",
+      "th": "/images/full/el0.webp"
+    },
+    {
+      "id": "brew-bloom",
+      "t": "Brew & Bloom",
+      "k": "Landing page",
+      "ind": "Cafe & coffee shop",
+      "d": "A warm, inviting landing page designed to showcase specialty coffee and local community vibes through modern aesthetics.",
+      "f": [
+        "Menu section with filters",
+        "Guest testimonials",
+        "Photo gallery"
+      ],
+      "st": "Warm tones, cozy and professional",
+      "link": "https://my-site-yauts9rg-pranalibagilgekar1.wix-vibe-site.com",
+      "pg": [
+        {
+          "name": "Landing page",
+          "images": [
+            "/images/full/br0.webp",
+            "/images/full/br1.webp",
+            "/images/full/br2.webp",
+            "/images/full/br3.webp",
+            "/images/full/br4.webp",
+            "/images/full/br5.webp",
+            "/images/full/br6.webp",
+            "/images/full/br7.webp",
+            "/images/full/br8.webp",
+            "/images/full/br9.webp"
+          ]
+        }
+      ],
+      "c": "web",
+      "th": "/images/full/br0.webp"
+    },
+    {
+      "id": "hair-salon",
+      "t": "Hair Salon Website",
+      "k": "Landing page",
+      "ind": "Beauty & personal care",
+      "d": "A sophisticated landing page for a contemporary hair salon, highlighting its services, stylists and calming atmosphere, with an appointment booking form.",
+      "f": [
+        "Service showcase with pricing and duration",
+        "Client testimonials",
+        "Appointment booking form"
+      ],
+      "st": "Modern, artistic and calming, with elegant typography",
+      "link": "https://my-site-o2qczv64-pranalibagilgekar1.wix-vibe-site.com",
+      "pg": [
+        {
+          "name": "Landing page",
+          "images": [
+            "/images/full/sa0.webp",
+            "/images/full/sa1.webp",
+            "/images/full/sa2.webp",
+            "/images/full/sa3.webp",
+            "/images/full/sa4.webp",
+            "/images/full/sa5.webp",
+            "/images/full/sa6.webp",
+            "/images/full/sa7.webp"
+          ]
+        }
+      ],
+      "c": "web",
+      "th": "/images/full/sa0.webp"
+    }
+  ],
+  "videos": [
+    {
+      "id": "cafe-coffee-promo",
+      "t": "Café & Coffee – Product Promotional Editing",
+      "ct": "Café & Coffee Promo",
+      "k": "Product promotional video",
+      "ind": "Cafe & Coffee",
+      "st": "Warm, cosy, premium, café-inspired",
+      "line": "Warm, cosy coffee promo built around espresso and latte moments.",
+      "d": "A visually appealing coffee promotional video built around warm tones, coffee preparation, and an inviting café atmosphere.",
+      "b": [
+        "Conceptualized and edited the complete video independently.",
+        "Arranged shots of coffee beans, espresso extraction, and latte preparation into a smooth visual flow.",
+        "Used warm-toned imagery to create a cosy, premium café atmosphere.",
+        "Focused on sequencing, pacing, and smooth transitions."
+      ],
+      "role": "Complete video editing, sequencing, transitions, pacing, and creative direction.",
+      "obj": "To create an inviting promotional video that communicates the café experience and presents coffee products in an attractive, premium, and memorable way.",
+      "link": "https://drive.google.com/file/d/1ukD6SaUf15cuM6J6I-TWVOLwH_MKt6MV/view",
+      "th": "/images/full/vt-cafe.webp"
+    },
+    {
+      "id": "glowora-beauty-promo",
+      "t": "Glowora – Beauty & Cosmetics Promotional Video",
+      "ct": "Glowora Beauty Promo",
+      "k": "Product promotional video",
+      "ind": "Beauty & Cosmetics",
+      "st": "Clean, polished, modern, beauty-led",
+      "line": "Skincare, lip and nail products in one polished promo.",
+      "d": "A beauty-focused promotional video created to showcase skincare, lip products, and nail products through a modern and visually cohesive presentation.",
+      "b": [
+        "Independently handled the complete video creation and editing process.",
+        "Built a visual sequence featuring skincare, lipstick, and nail products.",
+        "Used typography to introduce and highlight each product category.",
+        "Worked on transitions, text placement, and timing for a clean, polished beauty-brand finish."
+      ],
+      "role": "Complete video editing, typography, transitions, colour coordination, and creative direction.",
+      "obj": "To present a beauty and cosmetics collection through an attractive promotional video that communicates the brand's visual identity and showcases its product range.",
+      "link": "https://drive.google.com/file/d/1wQPd18q6xbTgeaFKIXdPQSLinikkoA6x/view",
+      "th": "/images/full/vt-glow.webp"
+    },
+    {
+      "id": "anime-cinematic-edit",
+      "t": "Anime Cinematic – Emotional Video Editing",
+      "ct": "Anime Cinematic Edit",
+      "k": "Cinematic video edit",
+      "ind": "Anime & Entertainment",
+      "st": "Emotional, cinematic, typography-led",
+      "line": "An emotional anime edit told through scenes and animated text.",
+      "d": "An anime-based cinematic edit designed to communicate emotions and storytelling through carefully selected scenes and visual effects.",
+      "b": [
+        "Personally edited the complete video from beginning to end.",
+        "Selected and arranged anime scenes to build a connected visual narrative and emotional progression.",
+        "Used animated typography to emphasize important words and emotional moments.",
+        "Focused on smooth scene transitions, timing, and pacing to keep the edit engaging."
+      ],
+      "role": "Complete video editing, scene selection, sequencing, animated typography, transitions, timing, and visual finishing.",
+      "obj": "To transform anime footage into an engaging short-form edit that combines visual storytelling, emotion, and creative presentation.",
+      "link": "https://drive.google.com/file/d/1FOdxiEVWoH54N5Ukm2zaNgo9RS4u7b9Q/view?usp=drivesdk",
+      "th": "/images/full/vt-anime.webp"
+    },
+    {
+      "id": "interview-educational-edit",
+      "t": "Interview & Educational Content – Social Media Editing",
+      "ct": "Interview & Educational Reel",
+      "k": "Interview and educational reel",
+      "ind": "Educational Content",
+      "st": "Bold, text-led, easy to follow",
+      "line": "Spoken content turned into a bold, easy-to-follow short.",
+      "d": "A short-form interview-style video edit focused on presenting spoken content in a visually engaging and easy-to-follow format.",
+      "b": [
+        "Personally handled the complete video editing process.",
+        "Structured the footage to maintain a clear flow of information.",
+        "Used bold, animated typography to highlight important words and statements, with different text treatments to create visual hierarchy.",
+        "Focused on pacing and composition to keep viewers engaged throughout."
+      ],
+      "role": "Complete video editing, footage arrangement, typography, text animation, transitions, pacing, and final presentation.",
+      "obj": "To make informative and conversation-based content more engaging, visually structured, and suitable for short-form social media platforms.",
+      "link": "https://drive.google.com/file/d/1r-uF40tIP_WgDxkuxJN49rs9fjRO5uDJ/view?usp=drivesdk",
+      "th": "/images/full/vt-intv.webp"
+    }
+  ]
+}

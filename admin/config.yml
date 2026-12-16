@@ -1,0 +1,161 @@
+# NUVIX admin panel (Decap CMS) - login GitHub se hota hai.
+backend:
+  name: github
+  repo: nuvix1210-dot/nuvix-site   # GitHub repo (username/repo-naam)
+  branch: main
+  commit_messages:
+    create: 'Add {{collection}} "{{slug}}"'
+    update: 'Update {{collection}} "{{slug}}"'
+    delete: 'Delete {{collection}} "{{slug}}"'
+
+# Computer par test karne ke liye (npx decap-server). Live site par yeh apne aap ignore hota hai.
+local_backend: true
+
+publish_mode: simple
+media_folder: images/uploads
+public_folder: /images/uploads
+
+collections:
+  - name: projects
+    label: Projects
+    delete: false              # poori projects.json file kabhi delete na ho
+    editor:
+      preview: false
+    files:
+
+      # ---------------------------------------------------------- GRAPHICS
+      - name: graphics
+        label: Graphics Projects
+        file: projects.json
+        format: json
+        fields:
+          - label: Graphics Projects
+            name: graphics
+            widget: list
+            add_to_top: true
+            collapsed: true
+            label_singular: Graphics Project
+            summary: '{{fields.t}}'
+            hint: 'Naya project add karne ke liye "Add Graphics Project" dabao. Newest project sabse upar dikhta hai. Delete karne ke liye us project ke daayein taraf ka ✕ button dabao, phir Publish.'
+            fields:
+              - { label: Title, name: t, widget: string, hint: 'Jaise: Sweet Crumb Bakery Posts' }
+              - { label: Type, name: k, widget: string, hint: 'Jaise: Social media posters / Carousels & post sets' }
+              - { label: Industry, name: ind, widget: string, hint: 'Jaise: Bakery & desserts' }
+              - { label: Style, name: st, widget: string, hint: 'Jaise: Bold, warm, appetising' }
+              - { label: Description, name: d, widget: text, hint: '1-2 line mein project ke baare mein' }
+              - label: Tags
+                name: tg
+                widget: list
+                label_singular: tag
+                required: false
+                field: { label: Tag, name: tag, widget: string }
+                hint: 'Sirf pehla tag card par dikhta hai. Jaise: Canva design'
+              - label: Cover images
+                name: cv
+                widget: list
+                label_singular: cover image
+                min: 1
+                max: 6
+                hint: 'Card par dikhne wali photos (1 se 6, zyada nahi). Sabse achhi photos chuno.'
+                field: { label: Image, name: image, widget: image, allow_multiple: false, media_library: { config: { max_file_size: 1500000 } } }
+              - label: Image groups
+                name: pg
+                widget: list
+                min: 1
+                label_singular: Image group
+                summary: '{{fields.name}}'
+                hint: 'Project page par photos groups mein dikhti hain. Ek hi group bhi chalega.'
+                fields:
+                  - { label: Group name, name: name, widget: string, hint: 'Jaise: Burger posters' }
+                  - label: Images
+                    name: images
+                    widget: list
+                    min: 1
+                    label_singular: image
+                    field: { label: Image, name: image, widget: image, allow_multiple: false, media_library: { config: { max_file_size: 1500000 } } }
+              - { label: Canva link, name: link, widget: string, required: false, hint: 'Sirf magazine/Canva wale projects ke liye. Nahi hai to khali chhodo.' }
+              - { label: id, name: id, widget: hidden, required: false }
+              - { label: c, name: c, widget: hidden, default: design, required: false }
+
+      # ---------------------------------------------------------- WEBSITES
+      - name: websites
+        label: Website Projects
+        file: projects.json
+        format: json
+        fields:
+          - label: Website Projects
+            name: websites
+            widget: list
+            add_to_top: true
+            collapsed: true
+            label_singular: Website Project
+            summary: '{{fields.t}}'
+            hint: 'Naya project add karne ke liye "Add Website Project" dabao. Delete karne ke liye us project ke daayein taraf ka ✕ button dabao, phir Publish.'
+            fields:
+              - { label: Title, name: t, widget: string, hint: 'Jaise: Taste Haven Café' }
+              - { label: Type, name: k, widget: string, hint: 'Jaise: Multi-page website / Landing page / E-commerce website' }
+              - { label: Industry, name: ind, widget: string, hint: 'Jaise: Cafe' }
+              - { label: Style, name: st, widget: string, hint: 'Jaise: Warm, refined, welcoming' }
+              - { label: Description, name: d, widget: text, hint: '1-2 line mein website ke baare mein' }
+              - label: Key features
+                name: f
+                widget: list
+                label_singular: feature
+                required: false
+                field: { label: Feature, name: feature, widget: string }
+                hint: 'Jaise: Reservation flow. 3 features achhe lagte hain.'
+              - { label: Live website link, name: link, widget: string, required: false, hint: 'Website ka link. Nahi hai to khali chhodo.' }
+              - label: Screenshot groups (pages)
+                name: pg
+                widget: list
+                min: 1
+                label_singular: Page
+                summary: '{{fields.name}}'
+                hint: 'Har page ke liye ek group, jaise Home, Menu, Contact. Ek hi group bhi chalega.'
+                fields:
+                  - { label: Page name, name: name, widget: string, hint: 'Jaise: Home' }
+                  - label: Screenshots
+                    name: images
+                    widget: list
+                    min: 1
+                    label_singular: screenshot
+                    field: { label: Screenshot, name: image, widget: image, allow_multiple: false, media_library: { config: { max_file_size: 1500000 } } }
+              - { label: Card cover image, name: th, widget: image, required: false, allow_multiple: false, media_library: { config: { max_file_size: 1500000 } }, hint: 'Card par dikhne wala screenshot. Khali chhodo to pehla screenshot apne aap use hoga.' }
+              - { label: id, name: id, widget: hidden, required: false }
+              - { label: c, name: c, widget: hidden, default: web, required: false }
+
+      # ---------------------------------------------------------- VIDEOS
+      - name: videos
+        label: Video Projects
+        file: projects.json
+        format: json
+        fields:
+          - label: Video Projects
+            name: videos
+            widget: list
+            add_to_top: true
+            collapsed: true
+            label_singular: Video Project
+            summary: '{{fields.t}}'
+            hint: 'Naya video add karne ke liye "Add Video Project" dabao. Delete karne ke liye us video ke daayein taraf ka ✕ button dabao, phir Publish.'
+            fields:
+              - { label: Title, name: t, widget: string, hint: 'Poora title, jaise: Café & Coffee – Product Promotional Editing' }
+              - { label: Short title for card, name: ct, widget: string, hint: 'Chhota naam, jaise: Café & Coffee Promo' }
+              - { label: Type, name: k, widget: string, hint: 'Jaise: Product promotional video' }
+              - { label: Industry, name: ind, widget: string, hint: 'Jaise: Cafe & Coffee' }
+              - { label: Style, name: st, widget: string, hint: 'Jaise: Warm, cosy, premium' }
+              - { label: Description (intro), name: d, widget: text, hint: '1-2 line ka intro' }
+              - label: Bullets
+                name: b
+                widget: list
+                label_singular: bullet
+                min: 4
+                max: 4
+                field: { label: Bullet, name: bullet, widget: text }
+                hint: 'Kya kya kiya, bilkul 4 chhote points.'
+              - { label: My Role, name: role, widget: text }
+              - { label: Objective, name: obj, widget: text }
+              - { label: Google Drive link, name: link, widget: string, hint: 'Drive link, "Anyone with the link can view" hona chahiye' }
+              - { label: Thumbnail image, name: th, widget: image, allow_multiple: false, media_library: { config: { max_file_size: 1500000 } }, hint: 'Video ka ek frame ya cover (vertical reel ho to 1080x1920 ya chhota)' }
+              - { label: Card crop (0 = upar, 100 = neeche), name: vp, widget: number, value_type: int, min: 0, max: 100, default: 45, required: false, hint: 'Card par photo ka kaunsa hissa dikhe. Pata na ho to 45 rehne do.' }
+              - { label: id, name: id, widget: hidden, required: false }
